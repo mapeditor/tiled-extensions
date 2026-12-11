@@ -3,8 +3,10 @@
   "version": "1.0.0",
   "description": "A repository with Tiled extensions",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@mapeditor/tiled-api": "^1.8.1",
-    "eslint": "^10.16.0"
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
   },
   "devEngines": {
     "packageManager": {
