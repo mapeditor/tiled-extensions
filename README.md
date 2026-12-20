@@ -54,6 +54,9 @@ npx eslint [your-extension.js]
   Assorted scripts
 * [fordesoft/cliff-generator](https://github.com/Fordesoft/cliff-generator)<br>
   Paint ground tiles, then instantly turn them into 9-slice cliffs. Most useful for top-down RPGs.
+* [Pixel Media](https://github.com/blovett80/pixel-creative-plugins/tree/main/studio#tiled)<br>
+  Generate a background from the Map menu and link it as an **image layer** in Tiled 1.11+.
+  Requires a local Python dialog and a PixelDojo or PixelRouter key. Live requests are paid.
 
 Also check out my [starred Tiled extensions](https://github.com/stars/bjorn/lists/tiled-extensions).
 
